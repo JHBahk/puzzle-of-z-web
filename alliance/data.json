@@ -316,7 +316,7 @@
       "number": 40,
       "x": 307,
       "y": 529,
-      "nickname": ""
+      "nickname": "루이"
     },
     {
       "number": 41,
@@ -679,6 +679,6 @@
       "nickname": ""
     }
   ],
-  "updated_at_kst": "2026-11-28T13:58:51+09:00",
+  "updated_at_kst": "2026-11-28T13:58:59+09:00",
   "note": "Prior 104-slot layout minus former slots 74 89 93 97, facilities warehouse and hospital X-2, renumbered 1-100 by distance from sound trap. Do not modify raid targets.; initial nickname list is empty until guild leader enters names."
 }
